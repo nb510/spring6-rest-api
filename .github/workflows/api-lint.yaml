@@ -14,4 +14,4 @@ jobs:
     - name: Install Redocly CLI
       run: npm install -g @redocly/cli@latest
     - name: Run lint tests
-      run: readocly lint ./openapi/openapi.yaml --format=github-actions
+      run: redocly lint ./openapi/openapi.yaml --format=github-actions
